@@ -1,16 +1,14 @@
-## Hi there 👋
+## 👋 Hello, I'm Chen Qi.
+### 关于我
+- 专业：计算机科学与技术 Computer Science
+- 身份：在读留学生
+- 语言：中文母语，熟练使用英文进行专业学习与文档阅读
 
-<!--
-**cqhnb8549-gif/cqhnb8549-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 技术方向
+- 擅长：Python、Java、前端基础、计算机网络、数据库
+- 正在学习：软件开发、人工智能基础、Web 开发、Git/GitHub 版本控制
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 个人爱好
+编程学习、研究新技术、追剧、运动、记录留学日常
+### 🎯 学习目标
+认真钻研计算机专业知识，提升代码能力与项目实战能力，熟练掌握开发工具，为今后编程开发和深造打下扎实基础。
